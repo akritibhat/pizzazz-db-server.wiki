@@ -1,4 +1,4 @@
-Use Case 10 - Provide URL to GitHub Wiki with DETAILED Instructions to test an admin edits/updates a particular user 
+Use Case 10 
 Admin user can log in to the site with credentials (admin/admin)
 
 Admin has the access to admin home page - [http://pizzazz.herokuapp.com/manage](http://pizzazz.herokuapp.com/manage) via a link on his profile page
