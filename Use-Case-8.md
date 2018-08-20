@@ -1,4 +1,4 @@
-Use Case 8 - Provide URL to GitHub Wiki with DETAILED Instructions to test an admin creates a user 
+Use Case 8 - 
 
 Admin user can log in to the site with credentials (admin/admin)
 
