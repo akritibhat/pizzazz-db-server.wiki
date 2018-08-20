@@ -1,5 +1,12 @@
-List and describe all the roles in your project. Required roles were anonymous (not logged in), identified (logged in), and admin. Depending on the number of participants in your team, and whether you are undergraduate or graduate, you were required to provide additional roles. Also, you were allowed to replace one user for an API. Specific role/API requirements might apply to you with permission from the instructor. Please use the following username/passwords for the users in different roles: ROLE1: alice/alice, ROLE2: bob/bob, ROLE3: charlie/charlie, ROLE4: dan/dan, ADMIN: admin/admin
+alice/alice (username/password) 
 
-alice/alice (username/password) *
-While logged in as alice, use the application to create representative data, e.g., review several movies, follow several users, etc. In a wiki page in your GitHub repository, describe IN DETAIL what should the grader expect to see and do if they login as this user. Provide a link to the wiki page here
+This is an account for a normal registered user. When logged in, go to Profile by selecting alice from Top Right corner, which opens up the profile page.
+
+You can select Edit Profile button and it opens up a page to edit the profile.
+You can browse through the website and post comment on a salon, which would be posted on your profile.
+
+Then come back to your profile.
+The comments you posted would be available on your profile with the link to the salon for which comment was posted.
+
+
 
