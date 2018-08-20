@@ -9,4 +9,4 @@ if salon link is:
 https://pizzazz.herokuapp.com/salon/qdG04nTH6a7Kn225mrfr7w 
 Enter qdG04nTH6a7Kn225mrfr7w  in the website 
 
-Admin would also get a list of all the user profiles based on the roles and has the ability to delete user profiles.
+Admin would also get a list of all the user profiles based on the roles and has the ability to edit, update and delete user profiles.
